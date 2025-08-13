@@ -13,7 +13,7 @@ class RoleBase(SQLModel):
 class Role(RoleBase, table=True):
     """Role table schema."""
 
-    id: str = Field(default=None, primary_key=True)
+    id: int = Field(default=None, primary_key=True)
 
 
 class RoleUpdate(SQLModel):
